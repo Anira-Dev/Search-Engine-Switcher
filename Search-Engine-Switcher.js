@@ -5,8 +5,8 @@
 // @description  快捷搜索引擎切换器：支持新增、删除、排序、位置自定义
 // @author       EchoRan6319
 // @license      MIT
-// @homepageURL  https://github.com/SiRan-Dev/Search-Engine-Switcher
-// @supportURL   https://github.com/SiRan-Dev/Search-Engine-Switcher/issues
+// @homepageURL  https://github.com/Anira-Dev/Search-Engine-Switcher
+// @supportURL   https://github.com/Anira-Dev/Search-Engine-Switcher/issues
 // @match        *://*/*
 // @grant        GM_getValue
 // @grant        GM_setValue
